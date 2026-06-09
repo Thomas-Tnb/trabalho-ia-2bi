@@ -2,11 +2,11 @@
 
 ### 1. Dataset Utilizado e Origem dos Dados
 
-O conjunto de dados utilizado neste projeto é o **Heart Disease Dataset**, um marco histórico na comunidade de aprendizado de máquina, hospedado originalmente pelo repositório de IA da **UCI (University of California, Irvine)**.
+O conjunto de dados utilizado neste projeto é o **Heart Disease Dataset**, uma base bem popular na comunidade de aprendizado de máquina, hospedado originalmente pelo repositório de IA da **UCI (University of California, Irvine)**.
 
-Embora o banco de dados original reúna registros de quatro instituições globais (Cleveland, Hungria, Suíça e Long Beach), esta equipe optou estrategicamente por utilizar **apenas o subconjunto da Cleveland Clinic Foundation (Ohio, EUA)**, sob a supervisão do Dr. Robert Detrano.
+Embora o banco de dados original reúna registros de quatro instituições globais (Cleveland, Hungria, Suíça e Long Beach),optamos estrategicamente por utilizar **apenas o subconjunto da Cleveland Clinic Foundation (Ohio, EUA)**, sob a supervisão do Dr. Robert Detrano.
 
-### 2. Justificativa da Escolha do Subconjunto (Análise Crítica)
+### 2. Por que decidimos usar apenas os dados de Cleveland ?
 
 As bases da Suíça e de Long Beach apresentam mais de 90% de dados faltantes (_missing values_) em atributos preditivos cruciais, como o resultado da talassemia e o número de vasos principais. A inclusão desses dados internacionais exigiria técnicas agressivas de imputação artificial, o que introduziria ruído estatístico, prejudicando o hiperplano de separação do SVM e a pureza dos nós da Árvore de Decisão. Portanto, focamos na base de Cleveland por sua alta integridade e confiabilidade clínica.
 
@@ -14,6 +14,9 @@ As bases da Suíça e de Long Beach apresentam mais de 90% de dados faltantes (_
 
 O dataset é consumido diretamente de forma automatizada no código-fonte do projeto através da URL oficial pública:
 `https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data`
+
+Link para saber mais sobre o dataset no site da UCI :
+`https://archive.ics.uci.edu/dataset/45/heart+disease`
 
 ---
 
@@ -26,7 +29,7 @@ O dataset é consumido diretamente de forma automatizada no código-fonte do pro
 
 ### 4. Principais Atributos ou Características
 
-Os dados originais foram traduzidos para o Português (PT-BR) para garantir melhor legibilidade do código e das visualizações gráficas. Os 13 atributos preditivos utilizados são:
+O dataset original contém 76 colunas, porém muitas das colunas contém dados administrativos do hospital ou exames redundantes, os próprios pesquisadores originais do estudo publicaram que, embora tenham coletado 76 variáveis clínicas dos pacientes, a esmagadora maioria dos artigos científicos e experimentos práticos de IA utiliza apenas esses 13 atributos específicos por serem os fatores de risco clínicos mais consolidados pela medicina. Portanto o próprio instituto já nos disponibiliza um dataset mais compacto com as colunas mais relevantes. Os dados originais foram traduzidos para o Português para melhorar a legibilidade no código e nas visualizações gráficas. Os 13 atributos preditivos utilizados são:
 
 | Atributo em PT-BR           | Tipo       | Descrição                                                                        |
 | :-------------------------- | :--------- | :------------------------------------------------------------------------------- |

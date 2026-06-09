@@ -91,7 +91,7 @@ y_pred_svm = modelo_svm.predict(X_test_scaled)
 
 
 # ==========================================
-# AVALIAÇÃO E GRÁFICOS
+#   AVALIAÇÃO E GRÁFICOS
 # ==========================================
 print("\n================ ACURÁCIA DOS MODELOS ================")
 print(f"Árvore de Decisão: {accuracy_score(y_test, y_pred_tree):.4f}")

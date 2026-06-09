@@ -4,15 +4,13 @@ Disciplina de Inteligência Artificial - Professor Munif - Unicesumar 2026
 
 ## 👥 Integrantes
 
-- Thomas [Seu Sobrenome] - RA: XXXXXXXX
-- [Nome do Aluno 2] - RA: XXXXXXXX
-- [Nome do Aluno 3] - RA: XXXXXXXX
-- [Nome do Aluno 4] - RA: XXXXXXXX
+- Thomas Yudi Jarrus Tanabe - RA: 23152095-2
+- Henrique Zolin Medeiros - RA: 23167579-2
+- Rafael Tudela Rizental - RA: 230154802
+- Rafael Farah Gebara - RA: 23000455-2
 
 ## 📝 Resumo do Projeto
 
-Este projeto tem como objetivo desenvolver e comparar dois modelos de Inteligência Artificial para prever a presença de doenças cardíacas em pacientes com base em indicadores clínicos tabulares.
+Este projeto tem como objetivo desenvolver e comparar dois modelos para prever a presença de doenças cardíacas em pacientes com base em indicadores clínicos tabulares.
 
-Para atender aos requisitos da disciplina, utilizamos um algoritmo de **Árvore de Decisão** (estudado na Parte 1) e um modelo de **Support Vector Machine - SVM** (estudado na Parte 2). O relatório completo sobre o conjunto de dados pode ser encontrado no arquivo `DATASET.md` deste repositório.
-
-_Nota: Os gráficos de avaliação, comparação de resultados e a conclusão detalhada serão adicionados a este arquivo após a consolidação dos testes._
+Utilizamos um algoritmo de **Árvore de Decisão** (1º Bimestre) e um modelo de **Support Vector Machine - SVM** (2º Bimestre). O relatório completo sobre a base de dados pode ser encontrado no arquivo `DATASET.md` deste repositório.
